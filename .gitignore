@@ -78,6 +78,8 @@ inc/
 # cpanfile.snapshot should generally be ignored for library code, otherwise included
 # cpanfile.snapshot
 
+
 # AoC bittet darum, die Puzzle-Inputs nicht zu veröffentlichen
 input.txt
 */*/input/*
+
