@@ -1,3 +1,41 @@
+# -*- mode: gitignore; -*-
+
+# Emacs Files
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Org-mode
+.org-id-locations
+*_archive
+
+# flymake-mode
+*_flymake.*
+
+# elpa packages
+/elpa/
+
+# reftex files
+*.rel
+
+# AUCTeX auto folder
+/auto/
+
+# Flycheck
+flycheck_*.el
+
+# directory configuration
+.dir-locals.el
+
+# undo-tree
+*.~undo-tree~
+
+# Perl ignores
 .last_cover_stats
 /META.yml
 /META.json
@@ -5,7 +43,6 @@
 *.o
 *.pm.tdy
 *.bs
-*~
 
 # Devel::Cover
 cover_db/
@@ -40,3 +77,9 @@ inc/
 /.carmel/
 # cpanfile.snapshot should generally be ignored for library code, otherwise included
 # cpanfile.snapshot
+
+
+# AoC bittet darum, die Puzzle-Inputs nicht zu veröffentlichen
+input.txt
+*/*/input/*
+
