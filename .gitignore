@@ -1,7 +1,6 @@
 # -*- mode: gitignore; -*-
 
 # Emacs Files
-
 *~
 \#*\#
 /.emacs.desktop
@@ -18,10 +17,6 @@ tramp
 # flymake-mode
 *_flymake.*
 
-# eshell files
-/eshell/history
-/eshell/lastdir
-
 # elpa packages
 /elpa/
 
@@ -31,29 +26,16 @@ tramp
 # AUCTeX auto folder
 /auto/
 
-# cask packages
-.cask/
-dist/
-
 # Flycheck
 flycheck_*.el
-
-# server auth directory
-/server/
-
-# projectiles files
-.projectile
 
 # directory configuration
 .dir-locals.el
 
-# network security
-/network-security.data
-
 # undo-tree
 *.~undo-tree~
 
-# Perl
+# Perl ignores
 .last_cover_stats
 /META.yml
 /META.json
@@ -95,3 +77,7 @@ inc/
 /.carmel/
 # cpanfile.snapshot should generally be ignored for library code, otherwise included
 # cpanfile.snapshot
+
+# AoC bittet darum, die Puzzle-Inputs nicht zu veröffentlichen
+input.txt
+*/*/input/*
